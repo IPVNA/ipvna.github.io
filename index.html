@@ -21,8 +21,8 @@
   "alternateName": "IPVNA",
   "url": "https://ipvna.github.io/",
   "description": "The International Primate Vet-PI Neuroscience Alliance (IPVNA), founded by Michele A. Basso, PhD, is a global consortium of more than 300 veterinarians and investigators advancing refinement and best practices in nonhuman primate neuroscience.",
-  "foundingDate": "2023",
-  "email": "IPVNA1@gmail.com",
+  "foundingDate": "2024",
+  "email": "ipvna.alliance@outlook.com",
   "founder": {
     "@type": "Person",
     "name": "Michele A. Basso",
@@ -232,7 +232,8 @@
   }
 
   /* ---------- members ---------- */
-  .mem-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+  .mem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  @media(max-width:1040px){.mem-grid{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:860px){.mem-grid{grid-template-columns:1fr}}
   .mem{background:#fff;border:1px solid var(--line);border-top:3px solid var(--clay);
     border-radius:5px;padding:30px 30px 32px;display:flex;flex-direction:column}
@@ -284,6 +285,8 @@
   }
   .contact-box .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#cbb6a1;margin-bottom:7px}
   .contact-box .val{font-family:var(--serif);font-size:19px;color:#fff;word-break:break-word}
+  .contact-box .val a{color:#fff;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.45)}
+  .contact-box .val a:hover{text-decoration-color:#fff}
 
   /* ---------- footer ---------- */
   footer{background:var(--paper-2);border-top:1px solid var(--line);padding:52px 0 40px;font-size:14px;color:var(--mute)}
@@ -324,7 +327,7 @@
   <div class="scrim"></div>
   <div class="wrap">
     <div class="hero-in">
-      <p class="eyebrow on-dark">Founded 2023 · 15 countries · 4 continents</p>
+      <p class="eyebrow on-dark">Founded 2024 · 15 countries · 4 continents</p>
       <h1>Veterinarians and investigators:<em>&nbsp;together toward shared goals.</em></h1>
       <p class="lede">The International Primate Vet–PI Neuroscience Alliance (IPVNA) is a global consortium of more than 300 veterinarians, investigators, trainees, and technicians advancing neuroscience and animal welfare by sharing experiences and best practices in nonhuman primate neuroscience.</p>
       <div class="hero-cta">
@@ -356,7 +359,7 @@
       <p class="eyebrow">About the Alliance</p>
       <h2 style="font-size:clamp(28px,3.5vw,40px);margin-bottom:22px">Partnership is the point.</h2>
       <p>Nonhuman primate neuroscience depends on professionals who are trained differently, answer to different authorities, and are too often set against one another: the laboratory animal veterinarian and the principal investigator. When that relationship works, animal welfare and scientific quality rise together. When it breaks down, both suffer — and so does public trust.</p>
-      <p><strong>IPVNA was founded in 2023 to build that relationship deliberately rather than leave it to chance.</strong> We bring veterinarians, investigators, trainees and technicians into the same room, every two months, to work through the questions each group usually handles alone: refinement of procedures, fluid and dietary regulation, enrichment, endpoint criteria, regulatory interpretation, and the practical realities of oversight.</p>
+      <p><strong>IPVNA was founded in 2024 to build that relationship deliberately rather than leave it to chance.</strong> We bring veterinarians, investigators, trainees and technicians into the same room, every two months, to work through the questions each group usually handles alone: refinement of procedures, fluid and dietary regulation, enrichment, endpoint criteria, regulatory interpretation, and the practical realities of oversight.</p>
       <p>We are not a credentialing body and we do not speak for any institution. We are a working community — now more than 300 members across 15 countries and 4 continents — committed to the position that welfare expertise and scientific expertise are partners, not adversaries.</p>
       <blockquote class="pull">
         The shifting role of the laboratory animal veterinarian placed by institutions is an emerging concern — and one best addressed by the two professions together.
@@ -557,7 +560,7 @@
       <div class="rule"></div>
       <p class="eyebrow">Members Area</p>
       <h2>Member resources</h2>
-      <p>Two resources are open to IPVNA members: the shared document library and the bimonthly meeting. Access to each is approved by the Alliance, so you may be asked to request it the first time.</p>
+      <p>Three resources are open to IPVNA members: the shared document library, the bimonthly meeting and the members&rsquo; Slack. Access to each is approved by the Alliance, so you may be asked to request it the first time.</p>
     </div>
 
     <div class="mem-grid">
@@ -565,20 +568,27 @@
       <article class="mem">
         <h3>Document library</h3>
         <p>Meeting notes, slides, shared refinement protocols and working drafts contributed by members.</p>
-        <a class="btn" href="https://drive.google.com/drive/folders/1_qj-goox5S-b2fY2aexHS9-7v4x975ae?usp=sharing">Open the document library</a>
-        <p class="note"><b>Access.</b> The library is restricted to members. You will be asked to sign in to Google; if your account is not yet on the list, click <b>Request access</b> and the Alliance will approve it. Requests are reviewed individually.</p>
+        <a class="btn" href="mailto:ipvna.alliance@outlook.com?subject=IPVNA%20document%20library">Request the document library</a>
+        <p class="note"><b>Access.</b> Write to us and we will send you the link.</p>
       </article>
 
       <article class="mem">
         <h3>Bimonthly meeting</h3>
         <p>The Alliance meets every two months. Sessions are cross-professional and open to every member.</p>
         <a class="btn" href="https://washington.zoom.us/meeting/register/DPPIDgwySqGVyA2yLXFsEg">Register for the meeting</a>
-        <p class="note"><b>Access.</b> Register once and you may attend any meeting in the series. Every registration is approved by the Alliance; the joining link and passcode arrive with your confirmation and are not published here. Registration is hosted on the University of Washington Zoom service.</p>
+        <p class="note"><b>Access.</b> Register once for the whole series. Every registration is approved, and the joining link arrives with your confirmation. Hosted on the University of Washington Zoom service.</p>
+      </article>
+
+      <article class="mem">
+        <h3>Members&rsquo; Slack</h3>
+        <p>Between meetings, members discuss refinement questions, regulatory interpretation and practical problems as they come up, across time zones.</p>
+        <a class="btn" href="mailto:ipvna.alliance@outlook.com?subject=IPVNA%20Slack%20invitation">Request an invitation</a>
+        <p class="note"><b>Access.</b> By invitation; write to us and we will send you one. <b>Messages are deleted after 90 days</b>, so anything worth keeping belongs in the document library.</p>
       </article>
 
     </div>
 
-    <p class="mem-foot">Not a member yet? Write to <a href="mailto:IPVNA1@gmail.com">IPVNA1@gmail.com</a> and we will send you an invitation. Membership is free.</p>
+    <p class="mem-foot">Not a member yet? Write to <a href="mailto:ipvna.alliance@outlook.com">ipvna.alliance@outlook.com</a> and we will send you an invitation. Membership is free.</p>
   </div>
 </section>
 
@@ -604,14 +614,14 @@
       </ul>
       <div class="contact-box">
         <div class="lbl">To request a membership invitation, write to</div>
-        <div class="val" id="contact-val">&nbsp;IPVNA1@gmail.com</div></div></div></div></section><footer><div class="wrap">
+        <div class="val" id="contact-val">&nbsp;<a href="mailto:ipvna.alliance@outlook.com?subject=IPVNA%20membership%20invitation">ipvna.alliance@outlook.com</a></div></div></div></div></section><footer><div class="wrap">
     <div class="foot-top">
       <div>
         <a class="brand" href="#top" style="margin-bottom:12px">
           <span class="mark" role="img" aria-label="Macaque">IP</span>
           <span><b>IPVNA</b><span>International Primate Vet–PI Neuroscience Alliance</span></span>
         </a>
-        <p style="margin:0;max-width:380px;font-size:14px">A global consortium of veterinarians and investigators advancing refinement and best practices in nonhuman primate neuroscience. Founded 2023.</p>
+        <p style="margin:0;max-width:380px;font-size:14px">A global consortium of veterinarians and investigators advancing refinement and best practices in nonhuman primate neuroscience. Founded 2024.</p>
           <p style="margin:10px 0 0;max-width:380px;font-size:14px">Founded by Michele A. Basso, PhD, Professor of Neurobiology and Biophysics, University of Washington.</p>
       </div>
       <nav class="foot-nav">
