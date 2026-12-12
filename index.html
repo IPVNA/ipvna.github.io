@@ -204,6 +204,8 @@
   .reg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   @media(max-width:900px){.reg-grid{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:600px){.reg-grid{grid-template-columns:1fr}}
+  .reg-grid.two{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:600px){.reg-grid.two{grid-template-columns:1fr}}
   .reg{
     background:#fff;border:1px solid var(--line);border-top:3px solid var(--clay);
     border-radius:4px;padding:24px 24px 26px;
@@ -347,7 +349,7 @@
       <div class="stat"><b>4</b><span>Continents</span></div>
       <div class="stat"><b>1</b><span>Vision</span></div>
     </div>
-    <p class="creed">Two professions, one vision: <em>excellence in science and animal welfare.</em></p>
+    <p class="creed">Two professions, one vision.<br><em>Excellence in science and animal welfare.</em></p>
   </div>
 </div>
 
@@ -361,7 +363,7 @@
       <p>Nonhuman primate neuroscience depends on professionals who are trained differently, answer to different authorities, and are too often set against one another: the laboratory animal veterinarian and the principal investigator. When that relationship works, animal welfare and scientific quality rise together. When it breaks down, both suffer — and so does public trust.</p>
       <p><strong>IPVNA was founded in 2024 to build that relationship deliberately rather than leave it to chance.</strong> We bring veterinarians, investigators, trainees and technicians into the same room, every two months, to work through the questions each group usually handles alone: refinement of procedures, fluid and dietary regulation, enrichment, endpoint criteria, regulatory interpretation, and the practical realities of oversight.</p>
       <p>We are not a credentialing body and we do not speak for any institution. We are a working community — now more than 300 members across 15 countries and 4 continents — committed to the position that welfare expertise and scientific expertise are partners, not adversaries.</p>
-      <p><strong>Every veterinarian in the Alliance is a member of the Association of Primate Veterinarians (APV) or the European Primate Veterinarians (EPV), and we follow the guidelines these organizations publish.</strong></p>
+      <p><strong>Veterinarians in the Alliance are members of the Association of Primate Veterinarians (APV) or the Association of European Primate Veterinarians (EPV) and we follow their guidelines.</strong></p>
       <blockquote class="pull">
         The shifting role of the laboratory animal veterinarian placed by institutions is an emerging concern — and one best addressed by the two professions together.
         <cite><br></cite>
@@ -467,6 +469,13 @@
           <span class="juris">International reference</span>
           <span class="go">nationalacademies.org · eighth edition →</span>
         </a>
+        <a class="reg" href="https://grants.nih.gov/grants/olaw/national_academies_guidelines_for_use_and_care.pdf">
+          <span class="abbr">The Red Book</span>
+          <div class="full">Guidelines for the Care and Use of Mammals in Neuroscience and Behavioral Research — National Research Council (2003)</div>
+          <p>Companion to the Guide for neuroscience and behavioral studies, including food and fluid regulation, restraint, surgery and experimental endpoints.</p>
+          <span class="juris">International reference</span>
+          <span class="go">grants.nih.gov · full text (PDF) →</span>
+        </a>
         <a class="reg" href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32010L0063">
           <span class="abbr">2010/63/EU</span>
           <div class="full">EU Directive on the protection of animals used for scientific purposes</div>
@@ -486,7 +495,7 @@
 
     <div class="res-group">
       <h3>Oversight and accreditation bodies</h3>
-      <div class="reg-grid">
+      <div class="reg-grid two">
         <a class="reg" href="https://www.aphis.usda.gov/animal-care/awa-services">
           <span class="abbr">USDA APHIS</span>
           <div class="full">Animal and Plant Health Inspection Service — Animal Care</div>
@@ -520,13 +529,20 @@
 
     <div class="res-group">
       <h3>Professional and research organizations</h3>
-      <div class="reg-grid">
+      <div class="reg-grid two">
         <a class="reg" href="https://www.simiancollective.com">
           <span class="abbr">SimCo</span>
           <div class="full">Simian Collective</div>
           <p>A community of neuroscientists supporting the role of nonhuman primates in scientific and medical discovery.</p>
           <span class="juris">International</span>
           <span class="go">simiancollective.com →</span>
+        </a>
+        <a class="reg" href="https://www.eara.eu">
+          <span class="abbr">EARA</span>
+          <div class="full">European Animal Research Association</div>
+          <p>Brings organizations together to support responsible biomedical research and openness about animal research.</p>
+          <span class="juris">Europe</span>
+          <span class="go">eara.eu →</span>
         </a>
         <a class="reg" href="https://www.primatevets.org">
           <span class="abbr">APV</span>
@@ -542,17 +558,10 @@
           <span class="juris">Europe</span>
           <span class="go">epvassociation.org →</span>
         </a>
-        <a class="reg" href="https://www.eara.eu">
-          <span class="abbr">EARA</span>
-          <div class="full">European Animal Research Association</div>
-          <p>Brings organizations together to support responsible biomedical research and openness about animal research.</p>
-          <span class="juris">Europe</span>
-          <span class="go">eara.eu →</span>
-        </a>
       </div>
     </div>
 
-    <p class="reg-note"><strong>A note on affiliation.</strong> The statutes, policies and organizations named above are listed as the context in which our members work. IPVNA is independent of each of them. Nothing here implies endorsement, accreditation or partnership in either direction. The one exception is professional membership: every IPVNA veterinarian is an individual member of APV or EPV, and the Alliance follows the guidelines these organizations publish. Membership is held by the veterinarians themselves; APV and EPV do not sponsor or speak for IPVNA. Each box links to the body’s own text; links checked 3 December 2026.</p>
+    <p class="reg-note"><strong>A note on affiliation.</strong> The statutes, policies and organizations named above are listed as the context in which our members work. IPVNA is independent of each of them. Nothing here implies endorsement, accreditation or partnership in either direction. The one exception is professional membership: IPVNA veterinarians are individual members of APV or EPV, and the Alliance follows their guidelines. Membership is held by the veterinarians themselves; APV and EPV do not sponsor or speak for IPVNA. Each box links to the body’s own text; links checked 3 December 2026.</p>
   </div>
 </section><!-- ================= MEMBERS ================= -->
 <section class="alt" id="members">
